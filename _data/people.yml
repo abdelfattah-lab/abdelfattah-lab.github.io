@@ -581,6 +581,10 @@ bokun:
   name: Bokun Wang
   collab: true
   affiliation: UT Austin
+ziyu:
+  name: Ziyu Zhao
+  collab: true
+  affiliation: CMU
 arian:
   name: Arian Raje
   collab: true
@@ -597,3 +601,23 @@ gauri:
   name: Gauri Joshi
   collab: true
   affiliation: CMU
+dongmin:
+  name: Dongmin Han
+  collab: true
+  affiliation: Cornell
+hangyeol:
+  name: Hangyeol Mun
+  collab: true
+  affiliation: Cornell
+arnab:
+  name: Arnab Raha
+  collab: true
+  affiliation: Intel
+amit:
+  name: Amit Agarwal
+  collab: true
+  affiliation: Intel
+mark:
+  name: Mark Anders
+  collab: true
+  affiliation: Intel
