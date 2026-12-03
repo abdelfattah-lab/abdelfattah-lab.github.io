@@ -1,9 +1,9 @@
 ---
 title: "DraftSelect: Plug-and-Play Patch for Enhancing Existing Draft Models on Long Context"
 authors:
-  - name: Po-Shen Chen
+  - key: poshen
     equal: true
-  - name: Brian J Chan
+  - key: brian
     equal: true
   - key: chichih
   - key: yahya
