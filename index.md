@@ -73,6 +73,9 @@ home: true
       <div class="logo-cell pure-u-1-2 pure-u-sm-1-3 pure-u-md-1-4">
         <img src="/imgs/sponsors/xilinx.svg"     alt="Xilinx"     width="90">
       </div>
+      <div class="logo-cell pure-u-1-2 pure-u-sm-1-3 pure-u-md-1-4">
+        <img src="/imgs/sponsors/aws.png"     alt="AWS"     width="80">
+      </div>
     </div>
 
     <!--  Explanatory text --------------------------------------------------- -->
