@@ -10,7 +10,7 @@ authors:
   - key: mohamed
 venue: isca
 year: 2026
-date: 2026-6-01
+date: 2026-06-01
 teaser: ''
 tags:
   - llm
